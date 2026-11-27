@@ -29,7 +29,7 @@ Your users should be able to:
 
 ### Want some support on the challenge? 
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.   
 
 ## Where to find everything    
     
