@@ -6,7 +6,7 @@ import Cart from "./components/Cart";
 export default function App() {
   const [cart, setCart] = useState([]);   
   
-  const addToCart = (product) => {
+  const addToCart = (product) => {  
     setCart((prev) => {
       const existing = prev.find((item) => item.name === product.name);      
 
