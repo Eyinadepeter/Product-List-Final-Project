@@ -8,7 +8,7 @@ export default function App() {
   
   const addToCart = (product) => {
     setCart((prev) => {
-      const existing = prev.find((item) => item.name === product.name);  
+      const existing = prev.find((item) => item.name === product.name);    
 
       if (existing) {
         return prev.map((item) =>
