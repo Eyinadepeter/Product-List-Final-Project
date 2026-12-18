@@ -5,7 +5,7 @@ This is a solution to the [Product list with cart challenge on Frontend Mentor](
 ## Table of contents   
     
 - [Overview](#overview)    
-  - [The challenge](#the-challenge)
+  - [The challenge](#the-challenge)   
   - [Screenshot](#screenshot)      
   - [Links](#links)
 - [My process](#my-process)  
